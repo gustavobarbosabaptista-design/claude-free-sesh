@@ -1,0 +1,6 @@
+npm install -g @gitlawb/openclaude
+
+openclaude
+
+-instalar node.js
+-instalar git 
